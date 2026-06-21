@@ -1,0 +1,15 @@
+﻿# 检测阈值配置
+detection:
+  vision_kill_ratio: 0.7      # 视野外击杀比例阈值
+  pre_juking_ratio: 0.5       # 预判躲避比例阈值
+  suspicion_score: 0.8        # 综合可疑分数阈值
+
+# 数据路径
+data:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+
+# 日志配置
+logging:
+  level: "INFO"
+  log_file: "logs/app.log"
